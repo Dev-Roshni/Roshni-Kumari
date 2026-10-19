@@ -1,61 +1,78 @@
-# 💫 Hi 👋, I'm Roshni Kumari
-**Frontend Developer | Aspiring Full Stack Developer | Tech Enthusiast from India 🇮🇳**
- 
- 👨‍💻 About Me
-- 🔭 I’m currently building responsive & dynamic web applications
-- 🌱 **I’m currently learning:** Advanced JavaScript, React.js, Node.js & Backend Development
-- 💡 Passionate about clean UI, performance & scalable applications
-- 🤝 Open to collaboration on React & Full Stack Projects
-- Email Me 👉 ✉️ **roshnikumari200305@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+# 👋 Hi, I'm Roshni Kumari
 
-🛠️ Tech Stack
-🌐 Frontend
-HTML5,
-CSS3,
-JavaScript (ES6+),
-React.js,
-Responsive Design
+### Aspiring Data Analyst | SQL | Power BI | Python | Pandas | NumPy
 
-⚙️ Backend (Learning & Growing)
-Node.js,
-Express.js,
-REST APIs
+📊 *Turning Data into Insights, and Insights into Better Decisions.*
 
-🛢️ Database
-MongoDB (Learning)
+I'm an MCA student and BCA graduate passionate about data analytics, business intelligence, and data-driven decision-making. I enjoy transforming raw data into meaningful insights through data cleaning, exploratory data analysis, SQL queries, and interactive Power BI dashboards.
 
-🔧 Tools
-Git & GitHub,
-VS Code,
-Postman
+## 👩‍💻 About Me
 
-📈 My Vision
-“Small consistent improvements every day lead to massive success tomorrow.”
-I believe in growing step by step — mastering frontend first, then evolving into a confident full stack developer.
+- 🎓 BCA Graduate | Currently pursuing MCA
+- 📊 Interested in Data Analytics, Business Intelligence, and MIS Reporting
+- 🔍 Exploring data patterns, business trends, and performance metrics
+- 🗄️ Working with SQL and PostgreSQL for data analysis and data modeling
+- 🐍 Developing my Python skills with Pandas and NumPy
+- 📈 Building interactive dashboards and KPI reports using Power BI and DAX
+- 🚀 Continuously learning and building practical, real-world analytics projects
+- 🤝 Open to collaborating on Data Analytics and Business Intelligence projects
+- 💼 Seeking entry-level opportunities as a Data Analyst or MIS Executive
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/roshni-kumari-dev) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Roshni Kumari) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roshnikumari200305@gmail.com) 
+## 🛠️ Technical Skills
 
-<!-- Snake Game Repo View -->
+**📊 Data Analytics & Business Intelligence**
+- Power BI
+- DAX & KPI Reporting
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Business Performance Analysis
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+**🗄️ Databases & Querying**
+- SQL
+- PostgreSQL
+- Data Cleaning
+- Data Modeling
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Dev-Roshni&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Dev-Roshni&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-Roshni&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+**🐍 Programming & Data Analysis**
+- Python
+- Pandas
+- NumPy
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Dev-Roshni&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**📑 Spreadsheet & Reporting Tools**
+- Google Sheets
+- LibreOffice Calc
+- Data Reporting
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Dev-Roshni&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**🔧 Tools & Platforms**
+- Git & GitHub
+- VS Code
+- Draw.io
+
+## 📌 Featured Project
+
+### 🛍️ E-commerce Growth, Profitability & Supply Chain Intelligence System
+
+An end-to-end analytics project designed to evaluate e-commerce performance and uncover actionable business insights across sales, customers, marketing, products, and inventory.
+
+**Key Highlights**
+- 📈 Analyzed revenue, orders, customer behavior, and business growth trends.
+- 👥 Evaluated customer acquisition, retention, and repeat-purchase patterns.
+- 📣 Examined marketing campaign performance, advertising spend, and ROAS.
+- 📦 Investigated product profitability, stock availability, and inventory risks.
+- 🗄️ Applied SQL-based data cleaning, relational data modeling, and analytical techniques.
+- 📊 Developed interactive Power BI dashboards with KPIs, DAX measures, and business insights.
+
+**Tech Stack:** Power BI · DAX · SQL · PostgreSQL · Data Modeling
+
+## 🎯 Career Objective
+
+My goal is to build a career in Data Analytics by combining analytical thinking, SQL, Python, and Power BI to solve business problems and deliver meaningful, data-driven insights.
+
+## 🌐 Connect With Me
+
+- 💼 **LinkedIn:** [Roshni Kumari](https://www.linkedin.com/in/roshni-kumari-dev/)
+- 📧 **Email:** [roshnikumari200305@gmail.com](mailto:roshnikumari200305@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Dev-Roshni&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⭐ *Turning data into insights, and insights into better decisions.*
